@@ -160,4 +160,18 @@ This repository is organized to include:
 - DBMS laboratory practicals
 - Important questions and revision materials
 
-## 🎓
+## 🎓Purpose
+
+This repository is maintained for learning and practicing Database Management Systems concepts, completing laboratory exercises, preparing for examinations, and building practical database development skills.
+
+All materials are organized according to the CS23401 course syllabus.
+
+👩‍💻 Maintained By
+
+Naina Bawanthade
+Computer Science and Information Technology
+MIT Campus, Anna University
+
+⭐ If you find this repository useful, don't forget to give it a star!
+
+#DBMS #SQL #PLSQL #DatabaseManagement #AnnaUniversity #ComputerScience
