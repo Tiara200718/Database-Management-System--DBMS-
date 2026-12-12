@@ -169,7 +169,7 @@ All materials are organized according to the CS23401 course syllabus.
 👩‍💻 Maintained By
 
 Naina Bawanthade
-Computer Science and Information Technology
+Computer Science and Engineering
 MIT Campus, Anna University
 
 ⭐ If you find this repository useful, don't forget to give it a star!
